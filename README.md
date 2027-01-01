@@ -93,7 +93,7 @@ Mastra's built-in memory stores conversation threads and messages through a stor
 
 ## Links
 
-- MIND developer docs and API keys: [m-i-n-d.ai/developer](https://m-i-n-d.ai/developer)
+- MIND developer docs and API keys: [docs.m-i-n-d.ai](https://docs.m-i-n-d.ai)
 - MIND for the Vercel AI SDK: [@astramindapp/ai-sdk](https://www.npmjs.com/package/@astramindapp/ai-sdk)
 - MIND MCP server, for MCP clients and Mastra's `MCPClient`: [@astramindapp/mcp-server](https://www.npmjs.com/package/@astramindapp/mcp-server)
 - Mastra tools: [mastra.ai/docs/agents/tools](https://mastra.ai/docs/agents/tools)
